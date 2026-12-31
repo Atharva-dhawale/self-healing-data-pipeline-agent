@@ -1,6 +1,6 @@
 # Self-Healing Data Pipeline Agent
 
-<p align="center"><img src="assets/hero.svg" alt="Self-Healing Data Pipeline Agent: evidence-backed pipeline repair proposals with human approval" width="100%"></p>
+<p align="center"><img src="assets/pipeline-loop.gif" alt="Animated overview of the pipeline stages from data input through validation, diagnosis, sandbox testing, and human review" width="100%"></p>
 <p align="center"><strong>An evidence-grounded diagnostic agent for detecting data pipeline failures, ranking likely causes, and proposing repairs for human review.</strong></p>
 <p align="center"><a href="#project-at-a-glance">Overview</a> · <a href="#how-the-system-is-designed-to-work">Workflow</a> · <a href="#failure-catalogue">Failure catalogue</a> · <a href="#evaluation-plan">Evaluation</a> · <a href="#project-documents">Documentation</a></p>
 
