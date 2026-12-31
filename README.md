@@ -1,6 +1,6 @@
 # Self-Healing Data Pipeline Agent
 
-<p align="center"><img src="assets/pipeline-loop.gif" alt="Animated overview of the pipeline stages from data input through validation, diagnosis, sandbox testing, and human review" width="100%"></p>
+![Cream-and-gold illustrated project banner for the Self-Healing Data Pipeline Agent](https://raw.githubusercontent.com/Atharva-dhawale/self-healing-data-pipeline-agent/main/assets/hero.svg)
 <p align="center"><strong>An evidence-grounded diagnostic agent for detecting data pipeline failures, ranking likely causes, and proposing repairs for human review.</strong></p>
 <p align="center"><a href="#project-at-a-glance">Overview</a> · <a href="#how-the-system-is-designed-to-work">Workflow</a> · <a href="#failure-catalogue">Failure catalogue</a> · <a href="#evaluation-plan">Evaluation</a> · <a href="#project-documents">Documentation</a></p>
 
@@ -8,7 +8,7 @@
 
 ## Project at a glance
 
-| | |
+| Field | Project details |
 |---|---|
 | **Project** | Self-Healing Data Pipeline Agent |
 | **Project ID** | MP-01.3 |
@@ -31,6 +31,8 @@ This project proposes a controlled assistant for that investigation. It will col
 - Measure diagnosis quality, false alarms, and repair outcomes.
 
 ## How the system is designed to work
+
+![Animated workflow: data source, ETL, validation, detection, evidence capture, diagnosis, sandbox testing, and human review](https://raw.githubusercontent.com/Atharva-dhawale/self-healing-data-pipeline-agent/main/assets/pipeline-loop.gif)
 
 **Public dataset → Extract, transform, load → DuckDB → Pandera validation → Failure detector → Structured evidence → Diagnostic agent → Ranked causes and proposed fix → Sandbox test → GitHub pull request → Human review**
 
