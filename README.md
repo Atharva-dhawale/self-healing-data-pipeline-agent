@@ -1,6 +1,6 @@
 # Self-Healing Data Pipeline Agent
 
-![Cream-and-gold illustrated project banner for the Self-Healing Data Pipeline Agent](https://raw.githubusercontent.com/Atharva-dhawale/self-healing-data-pipeline-agent/main/assets/hero.svg)
+![Animated cream-and-gold pipeline workflow showing the project stages](https://raw.githubusercontent.com/Atharva-dhawale/self-healing-data-pipeline-agent/main/assets/pipeline-loop.gif)
 <p align="center"><strong>An evidence-grounded diagnostic agent for detecting data pipeline failures, ranking likely causes, and proposing repairs for human review.</strong></p>
 <p align="center"><a href="#project-at-a-glance">Overview</a> · <a href="#how-the-system-is-designed-to-work">Workflow</a> · <a href="#failure-catalogue">Failure catalogue</a> · <a href="#evaluation-plan">Evaluation</a> · <a href="#project-documents">Documentation</a></p>
 
@@ -32,13 +32,13 @@ This project proposes a controlled assistant for that investigation. It will col
 
 ## How the system is designed to work
 
-![Animated workflow: data source, ETL, validation, detection, evidence capture, diagnosis, sandbox testing, and human review](https://raw.githubusercontent.com/Atharva-dhawale/self-healing-data-pipeline-agent/main/assets/pipeline-loop.gif)
-
 **Public dataset → Extract, transform, load → DuckDB → Pandera validation → Failure detector → Structured evidence → Diagnostic agent → Ranked causes and proposed fix → Sandbox test → GitHub pull request → Human review**
 
 The diagnostic agent is intended to work from evidence such as schema differences, data profiles, validation results, and execution context. The design keeps diagnosis, proposal, sandbox testing, and approval as separate steps.
 
 ## Failure catalogue
+
+![Illustrated catalogue of schema drift, null spikes, type changes, late data, and duplicate loads](https://raw.githubusercontent.com/Atharva-dhawale/self-healing-data-pipeline-agent/main/assets/failure-modes.svg)
 
 | Failure class | Example signal | Planned evidence |
 |---|---|---|
