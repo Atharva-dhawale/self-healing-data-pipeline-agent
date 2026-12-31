@@ -1,6 +1,6 @@
 # Self-Healing Data Pipeline Agent
 
-![Animated cream-and-gold pipeline workflow showing the project stages](https://raw.githubusercontent.com/Atharva-dhawale/self-healing-data-pipeline-agent/main/assets/pipeline-loop.gif)
+![Animated cream-and-gold pipeline workflow showing the project stages](https://raw.githubusercontent.com/Atharva-dhawale/self-healing-data-pipeline-agent/main/assets/pipeline-motion.gif)
 <p align="center"><strong>An evidence-grounded diagnostic agent for detecting data pipeline failures, ranking likely causes, and proposing repairs for human review.</strong></p>
 <p align="center"><a href="#project-at-a-glance">Overview</a> · <a href="#how-the-system-is-designed-to-work">Workflow</a> · <a href="#failure-catalogue">Failure catalogue</a> · <a href="#evaluation-plan">Evaluation</a> · <a href="#project-documents">Documentation</a></p>
 
